@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_ile_genmod_poisson",
+  "source_file": "ILE_Final_Publication_SAS Coding",
+  "source_blob_sha": "0dba8d501d577de7c4701d753bcee571221b066d",
+  "source_commit": "7bd9cb5e04f3e9b03f39e0ae4789c806b4617e05",
+  "notes": "PROC GENMOD unadjusted robust-Poisson GEE model (weighted, REPEATED subject=SEQN, CLASS ref-level, ESTIMATE contrasts) from lines ~732-746; original reads FINAL.FINAL_MISSING built from merged NHANES XPT transport files via hardcoded Windows libnames, substituted with a 15-row inline sample (SEQN, DIAB_STATUS, DMFT_CAT, WTMEC7YR)."
+}

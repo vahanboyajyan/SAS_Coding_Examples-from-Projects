@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T03:58:00Z",
+  "_captured_run_id": "r_f7933e4a08f24fbcba75c143fefd57ec",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote BREAST_1 (15 rows, 1 columns).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

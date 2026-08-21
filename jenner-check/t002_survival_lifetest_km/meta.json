@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_survival_lifetest_km",
+  "source_file": "Survival Analysis_Final_Project.sas",
+  "source_blob_sha": "17fc2a602ff08e7000c668a529f220d3f4bd1197",
+  "source_commit": "7bd9cb5e04f3e9b03f39e0ae4789c806b4617e05",
+  "notes": "PROC LIFETEST (Kaplan-Meier, OUTSURV=) + log-log transform DATA step from lines ~106-129; original reads FINAL.BREAST via a hardcoded Windows libname, substituted with a 15-row inline sample (hormon, rfstime, status). The upstream PROC GPLOT step was swapped for PROC PRINT so the bundle's result is verifiable via log/listing pinning."
+}

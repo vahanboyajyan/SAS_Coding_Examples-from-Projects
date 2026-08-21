@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ile_categorize_freq",
+  "source_file": "ILE_Final_Publication_SAS Coding",
+  "source_blob_sha": "0dba8d501d577de7c4701d753bcee571221b066d",
+  "source_commit": "7bd9cb5e04f3e9b03f39e0ae4789c806b4617e05",
+  "notes": "PROC FORMAT + diabetes-status/DMFT/sex/smoking-status derivation DATA step + PROC FREQ from lines ~230-403; original builds FINAL.COMBINED_SHORT by merging several NHANES XPT transport files via hardcoded Windows libnames, substituted with a 15-row inline sample. The DMFT tooth-decay array was trimmed from the original's 28 OHXnnCTC variables to the 4 columns mocked here (OHX02CTC-OHX05CTC); the derivation logic itself is unmodified."
+}

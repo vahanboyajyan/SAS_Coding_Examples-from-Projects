@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-21T03:58:00Z",
+  "_captured_run_id": "r_1c3ed07e91944491ac27789e3f01cdc6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT DIAB_STATUS defined (3 ranges).",
+    "NOTE: Wrote work.combined_short2 (15 rows, 24 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
