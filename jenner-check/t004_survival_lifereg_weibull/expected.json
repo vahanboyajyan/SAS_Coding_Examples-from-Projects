@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T03:58:00Z",
+  "_captured_run_id": "r_97d9179ee8d04be28bcc1d8a8345a47b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote BREAST_1 (15 rows, 3 columns).",
+    "NOTE: PROC LIFEREG using Python wrapper"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

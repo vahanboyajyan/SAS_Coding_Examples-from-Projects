@@ -1,0 +1,20 @@
+      The LIFEREG Procedure
+       Model Information
+Item                          Value
+-------------------------  --------
+Response Variable            rfstime
+Censor Variable               status
+Censor Value                       0
+Distribution               Weibull
+Number of Observations            15
+Number Censored                    4
+Number of Events                  11
+Log Likelihood             -89.0554
+      Analysis of Maximum Likelihood Parameter Estimates
+Parameter    DF  Estimate  Std Error  95% Confidence Limits  Chi-Square  Pr > ChiSq
+-----------  --  --------  ---------  ---------------------  ----------  ----------
+Intercept     1    7.0378     0.2550     6.5380     7.5377    761.5772      <.0001
+hormon        1    0.3248     0.4268    -0.5116     1.1613      0.5794      0.4466
+Scale         1    0.6729     0.1737     0.4057     1.1159
+Weibull Shape      1.4862
+

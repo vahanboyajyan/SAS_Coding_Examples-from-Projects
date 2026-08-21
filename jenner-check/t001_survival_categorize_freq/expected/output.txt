@@ -1,0 +1,142 @@
+                                                    treatment group
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+meno    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               6     75.00            6        75.00
+1               2     25.00            8       100.00
+
+                                   Cumulative    Cumulative
+grade    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                3     37.50            3        37.50
+2                2     25.00            5        62.50
+3                3     37.50            8       100.00
+
+                                     Cumulative    Cumulative
+age_cat    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+=<45               5     62.50            5        62.50
+45-60              3     37.50            8       100.00
+
+                                       Cumulative    Cumulative
+nodes_cat    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+=<3                  3     37.50            3        37.50
+4-9                  3     37.50            6        75.00
+>=10                 2     25.00            8       100.00
+
+                                      Cumulative    Cumulative
+size_cat    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+=<20 mm             3     37.50            3        37.50
+21-30 mm            3     37.50            6        75.00
+>30 mm              2     25.00            8       100.00
+
+                                          Cumulative    Cumulative
+er_cat          Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+>=20 fmol/mg            5     62.50            5        62.50
+<20 fmol/mg             3     37.50            8       100.00
+
+                                          Cumulative    Cumulative
+pgr_cat         Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+>=20 fmol/mg            5     62.50            5        62.50
+<20 fmol/mg             3     37.50            8       100.00
+                                                     placebo group
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+meno    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0               2     28.57            2        28.57
+1               5     71.43            7       100.00
+
+                                   Cumulative    Cumulative
+grade    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                1     14.29            1        14.29
+2                4     57.14            5        71.43
+3                2     28.57            7       100.00
+
+                                     Cumulative    Cumulative
+age_cat    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+=<45               1     14.29            1        14.29
+45-60              3     42.86            4        57.14
+>60                3     42.86            7       100.00
+
+                                       Cumulative    Cumulative
+nodes_cat    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+=<3                  4     57.14            4        57.14
+4-9                  2     28.57            6        85.71
+>=10                 1     14.29            7       100.00
+
+                                      Cumulative    Cumulative
+size_cat    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+=<20 mm             2     28.57            2        28.57
+21-30 mm            4     57.14            6        85.71
+>30 mm              1     14.29            7       100.00
+
+                                          Cumulative    Cumulative
+er_cat          Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+>=20 fmol/mg            4     57.14            4        57.14
+<20 fmol/mg             3     42.86            7       100.00
+
+                                          Cumulative    Cumulative
+pgr_cat         Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+>=20 fmol/mg            5     71.43            5        71.43
+<20 fmol/mg             2     28.57            7       100.00
+                                                     placebo group
+
+                                                   The FREQ Procedure
+
+Table of age_cat by hormon
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+age_cat |         0 |         1 |      Total
+--------+-----------+-----------+-----------
+=<45    |         1 |         5 |          6
+        |      6.67 |     33.33 |      40.00
+        |     16.67 |     83.33 |           
+        |     14.29 |     62.50 |           
+--------+-----------+-----------+-----------
+45-60   |         3 |         3 |          6
+        |     20.00 |     20.00 |      40.00
+        |     50.00 |     50.00 |           
+        |     42.86 |     37.50 |           
+--------+-----------+-----------+-----------
+>60     |         3 |         0 |          3
+        |     20.00 |      0.00 |      20.00
+        |    100.00 |      0.00 |           
+        |     42.86 |      0.00 |           
+--------+-----------+-----------+-----------
+Total   |         7 |         8 |         15
+        |     46.67 |     53.33 |     100.00
+
+Statistics for Table of age_cat by hormon
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 5.6250       0.0601
+Likelihood Ratio Chi-Square               2 7.0032       0.0301
+Mantel-Haenszel Chi-Square                1 5.1607       0.0231
+
+Phi Coefficient                      0.6124
+Contingency Coefficient              0.5222
+Cramer's V                           0.6124
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+

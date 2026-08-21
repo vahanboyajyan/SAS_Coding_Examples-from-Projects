@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-21T03:58:00Z",
+  "_captured_run_id": "r_3a3c82ef31984725b4b937b33aa9fe5d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.final_missing (15 rows, 4 columns).",
+    "NOTE:   Model fitted successfully with 15 observations",
+    "NOTE: OUTPUT dataset 'PREDS' created with 15 observations."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

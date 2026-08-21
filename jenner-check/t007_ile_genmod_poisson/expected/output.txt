@@ -1,0 +1,45 @@
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable       DMFT_CAT
+Distribution             poisson
+Link Function                log
+Number of Observations        15
+
+                          Analysis Of GEE Parameter Estimates                          
+
+Parameter      Estimate  Standard Error  Lower 95% CL  Upper 95% CL         Z  Pr > |Z|
+-------------  --------  --------------  ------------  ------------  --------  --------
+Intercept      -22.4553          0.0000      -22.4553      -22.4553    0.0000    1.0000
+DIAB_STATUS_1   22.2321          0.0000       22.2321       22.2321    0.0000    1.0000
+DIAB_STATUS_2   21.9445          0.0000       21.9445       21.9445    0.0000    1.0000
+
+        Criteria For Assessing Goodness Of Fit        
+
+Criterion                       DF     Value  Value/DF
+------------------------  --------  --------  --------
+Deviance                        12    4.8501    0.4042
+Scaled Deviance                 12    4.8501    0.4042
+Pearson Chi-Square              12    3.0000    0.2500
+Scaled Pearson X2               12    3.0000    0.2500
+Log Likelihood                       -9.4251          
+Full Log Likelihood                  -9.4251          
+AIC (smaller is better)              24.8501          
+AICC (smaller is better)             27.0319          
+BIC (smaller is better)              26.9743          
+
+    GEE Model Information    
+
+Item                    Value
+-------------------  --------
+Subject Effect           SEQN
+Working Correlation     unstr
+
+                                           Contrast Estimate Results                                           
+
+Label                          Estimate  Std Error  Chi-Square  Pr > ChiSq         Exp(Est)     Lower     Upper
+-----------------------------  --------  ---------  ----------  ----------  ---------------  --------  --------
+PR Diabetes vs No Diabetes      22.2321          .      0.0000      1.0000  4521652302.7701         .         .
+PR Prediabetes vs No Diabetes   21.9445          .      0.0000      1.0000  3391239227.0776         .         .

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_survival_phreg_cox",
+  "source_file": "Survival Analysis_Final_Project.sas",
+  "source_blob_sha": "17fc2a602ff08e7000c668a529f220d3f4bd1197",
+  "source_commit": "7bd9cb5e04f3e9b03f39e0ae4789c806b4617e05",
+  "notes": "PROC PHREG Cox proportional-hazards models (full-covariate + unadjusted) from lines ~336-347; original reads FINAL.BREAST via a hardcoded Windows libname, substituted with a 15-row inline sample and the script's own age/nodes/size/er/pgr categorization step reproduced in autoexec.sas."
+}

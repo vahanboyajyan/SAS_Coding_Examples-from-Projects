@@ -1,0 +1,115 @@
+       The PHREG Procedure       
+        Model Information        
+
+Data Set            WORK.BREAST_1
+Dependent Variable  rfstime      
+Censoring Variable  status       
+Censoring Value(s)  0            
+Ties Handling       BRESLOW      
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+        Class Level Information        
+
+                      Design Variables
+Class      Value                       
+---------  --------  --------  --------
+meno       0                1          
+           1                0          
+er_cat     1                1          
+           2                0          
+pgr_cat    1                1          
+           2                0          
+age_cat    1                1         0
+           2                0         1
+           3                0         0
+nodes_cat  1                1         0
+           2                0         1
+           3                0         0
+size_cat   1                1         0
+           2                0         1
+           3                0         0
+grade      1                1         0
+           2                0         1
+           3                0         0
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      15        11         4             26.67
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L                6.841            6.841
+AIC                     6.841            6.841
+SBC                     6.841            6.841
+
+                                          Analysis of Maximum Likelihood Estimates                                          
+
+Parameter                  DF   Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL    95% Upper CL
+---------  --------  --------  ---------  --------------  ----------  ----------  ------------  ------------  --------------
+hormon                      1   -1.11646         7.51216      0.0221      0.8819         0.327         0.000      811878.460
+meno       0                1   -3.14305         2.89227      1.1809      0.2772         0.043         0.000          12.500
+grade      1                1  -11.19908        12.08998      0.8581      0.3543         0.000         0.000      267492.073
+grade      2                1    1.46614        10.21254      0.0206      0.8858         4.332         0.000  2136313277.874
+age_cat    1                1   -4.42182         7.91852      0.3118      0.5766         0.012         0.000       66051.308
+age_cat    2                1   -1.71518         7.50193      0.0523      0.8192         0.180         0.000      437286.100
+nodes_cat  1                1  -14.08152        10.93068      1.6596      0.1977         0.000         0.000        1544.121
+nodes_cat  2                1   -1.75619         8.75669      0.0402      0.8410         0.173         0.000     4909159.609
+size_cat   1                1   -6.03055         8.83830      0.4656      0.4950         0.002         0.000       80193.436
+size_cat   2                1  -10.26513         9.26440      1.2277      0.2679         0.000         0.000        2677.840
+er_cat     1                1   10.87711         4.97766      4.7750      0.0289     52950.300         3.068   913826270.836
+pgr_cat    1                1   -8.27175        10.54991      0.6147      0.4330         0.000         0.000      244185.884
+
+       The PHREG Procedure       
+        Model Information        
+
+Data Set            WORK.BREAST_1
+Dependent Variable  rfstime      
+Censoring Variable  status       
+Censoring Value(s)  0            
+Ties Handling       BRESLOW      
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      15        11         4             26.67
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               49.442           49.336
+AIC                    49.442           51.336
+SBC                    49.442           51.734
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.1065         1      0.7441
+Wald                  0.1061         1      0.7446
+Score                 0.1064         1      0.7442
+
+                                   Analysis of Maximum Likelihood Estimates                                    
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+---------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+hormon            1  -0.19878         0.61027      0.1061      0.7446         0.820         0.248         2.711
+

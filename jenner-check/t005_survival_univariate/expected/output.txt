@@ -1,0 +1,56 @@
+                                                The UNIVARIATE Procedure
+                                                   Variable:  rfstime
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                      993.333333    Sum Observations        14900.000000
+Std Deviation             538.472266    Variance               289952.380952
+Skewness                    0.175355    Kurtosis                   -1.072574
+Uncorrected SS        18860000.000000    Corrected SS          4059333.333333
+Coeff Variation            54.208617    Std Error Mean            139.032941
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      993.333333  Std Deviation     538.472266
+Median    950.000000  Variance       289952.380952
+Mode               .  Range            1700.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min       200.000000
+1%           200.000000
+5%           200.000000
+10%          300.000000
+25% Q1       450.000000
+50% Median   950.000000
+75% Q3      1500.000000
+90%         1750.000000
+95%         1900.000000
+99%         1900.000000
+100% Max    1900.000000
+
+           Extreme Observations            
+
+       Lowest                Highest
+     Value       Obs        Value       Obs
+----------  --------  -----------  --------
+200.000000         9  1300.000000        13
+300.000000         6  1500.000000        10
+400.000000        12  1600.000000         4
+450.000000         3  1750.000000        14
+700.000000         8  1900.000000         7
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   7.14459    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
